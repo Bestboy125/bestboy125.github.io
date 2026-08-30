@@ -1,0 +1,415 @@
+<!--
+ * @Author: Mingtao Wang
+ * @Date: 2024-10-15 13:56:42
+ * @LastEditors: Mingtao Wang
+ * @Description: Mingtao Wang's academic homepage
+-->
+<!DOCTYPE html>
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta name="description" content="Mingtao Wang's academic homepage featuring research, publications, projects, and awards.">
+  <meta name="author" content="Mingtao Wang">
+  <link rel="shortcut icon" href="./images/logo.jpg">
+  <link
+    href='https://fonts.googleapis.com/css?family=Roboto:400,500,400italic,300italic,300,500italic,700,700italic,900,900italic'
+    rel='stylesheet' type='text/css'>
+  <link rel="stylesheet" href="./css/jemdoc.css" type="text/css">
+  <link rel="stylesheet" href="./css/file.css" type="text/css">
+  <script src="./js/file.js" type="text/javascript"></script>
+  <title>Mingtao Wang | Academic Homepage</title>
+</head>
+
+<body>
+  <div class="body-shadow-box">
+    <div class="navbar">
+      <div class="button_container">
+        <button class="button" onclick="buttonClick(this); smoothScroll('#biography')">Biography</button>
+        <button class="button" onclick="buttonClick(this); smoothScroll('#news')">News</button>
+        <button class="button" onclick="buttonClick(this); smoothScroll('#edu')">Education & Visiting</button>
+        <button class="button" onclick="buttonClick(this); smoothScroll('#pub')">Selected Publications</button>
+        <button class="button" onclick="buttonClick(this); smoothScroll('#exp')">Project Experience</button>
+        <button class="button" onclick="buttonClick(this); smoothScroll('#Awards')">Individual Awards</button>
+      </div>
+    </div>
+
+    <div id="layout-content" style="margin-top:5px">
+      <table class="table_background">
+        <tbody>
+          <h2 class="h2_background" id="biography">
+            <img src="./images/resume.png"
+              style="height: 25px; vertical-align: middle; margin-right: 1px;margin-top: 1px;">
+            Biography
+          </h2>
+          <tr>
+            <td width="60%">
+              <div id="toptitle">
+                <h1 class="italic">Mingtao Wang - 王铭涛 - Homepage &nbsp;</h1>
+              </div>
+              <div>
+                <!-- <span><img src="./images/name.png" alt="chinese name" width="75"></span> -->
+                <span style="font-size: 16.5px;" class="italic"><strong>Down-to-earth, quietly brilliant; still
+                    waters run deep.</strong></span>
+              </div>
+              <p></p>
+              <!-- # mark 自我介绍 -->
+              <div class="introduction">
+                <img src="./images/brief_introduction.png" alt="brief_introduction"
+                  style="height: 20px; vertical-align: middle; margin-right: 5px;">
+                  I am currently a master's student affiliated with the <a class="introduction_link"
+                  href="https://ai.csu.edu.cn/" target="_blank" rel="noopener noreferrer">School of Artificial
+                  Intelligence</a>, the <a class="introduction_link" href="https://gip.csu.edu.cn/" target="_blank"
+                  rel="noopener noreferrer">School of Geosciences and Info-Physics</a>, and <a
+                  class="introduction_link"
+                  href="https://baike.baidu.com/item/%E6%B9%98%E6%B1%9F%E5%AE%9E%E9%AA%8C%E5%AE%A4/61713197"
+                  target="_blank" rel="noopener noreferrer">Xiangjiang Laboratory</a> at Central South University,
+                  under the joint supervision of <a class="introduction_link"
+                  href="https://faculty.csu.edu.cn/taochao/zh_CN/zdylm/90564/list/index.htm" target="_blank"
+                  rel="noopener noreferrer">Prof. Chao Tao</a> and <a class="introduction_link"
+                  href="https://faculty.csu.edu.cn/lihaifeng/zh_CN/zdylm/100053/list/index.htm" target="_blank"
+                  rel="noopener noreferrer">Prof. Haifeng Li</a>. My research focuses on <span
+                  class="introduction_highlight">embodied intelligence for unmanned aerial vehicles (UAVs)</span>,
+                  including <span class="introduction_highlight">AI-based UAV localization and navigation</span>, <span
+                  class="introduction_highlight">UAV vision-language-action models</span>, and <span
+                  class="introduction_highlight">UAV vision-language navigation</span>. From the second semester of
+                  my senior year through the first semester of my master's program, I worked as an AI full-stack
+                  application development software engineer at a startup incubated by Central South University. Prior
+                  to that, I received my bachelor's degree from Northeastern University in 2025, under the supervision
+                  of <a class="introduction_link" href="http://www.zitu.neu.edu.cn/2019/0429/c1099a122695/page.htm"
+                  target="_blank" rel="noopener noreferrer">Prof. Defu Che</a>.
+              </div>
+              <br>
+              <p style="color: red;">
+                <img src="./images/notice.png" alt="notice"
+                  style="height: 20px; vertical-align: middle; margin-right: 5px;">
+                <strong>Feel free to contact me by email if you are interested in discussing or collaborating with
+                  me.</strong>
+              </p>
+              <!-- # mark 联系方式 -->
+              <h3 style="padding-top:-5px"></h3>
+              <a href="https://github.com/Bestboy125" target="_blank"><img src="./images/github.png" height="30px"
+                  style="margin-bottom:-3px"></a>&nbsp;
+              <div class="tooltip">
+                <a href="./images/qq_num.png" target="_blank"><img src="./images/QQ.png" height="30px"
+                    style="margin-bottom:-3px"></a>&nbsp;
+                <span class="tooltiptext">QQ:673827321</span>
+              </div>
+              <a href="https://www.zhihu.com/people/wangmingtao" target="_blank"><img src="./images/zhihu.png"
+                  height="30px" style="margin-bottom:-3px"></a>&nbsp;
+              <div class="tooltip">
+                <a href="mailto:wmingtao624@gmail.com" target="_blank"><img src="./images/gmail.png" height="31px"
+                    style="margin-bottom:-4px"></a>&nbsp;
+                <span class="tooltiptext">gmail:wmingtao624@gmail.com</span>
+              </div>
+              <div class="tooltip">
+                <a href="mailto:255011016@csu.edu.cn" target="_blank">
+                  <img src="./images/email.png" height="30px" style="margin-bottom:-4px">
+                </a>
+                <span class="tooltiptext">email:255011016@csu.edu.cn</span>
+              </div>
+            </td>
+
+            <td class="biography_photo_cell">
+              <img src="./images/mingtao-wang-portrait.jpg" class="biography_photo"
+                alt="Portrait of Mingtao Wang">
+            </td>
+
+            <td class="biography_photo_cell">
+              <img src="./images/mingtao-wang-casual.png" class="biography_photo"
+                alt="Mingtao Wang in his study">
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- <h2 class="h2_background" id="news">
+        <img src="./images/news.png" style="height: 25px; vertical-align: middle; margin-right: 1px;">
+        News
+      </h2>
+      <div style="height: 120px; overflow: auto;" class="table_background_x">
+        <ul>
+
+          <li>
+            [11/2024]
+            <img src="./images/yanhua.png" style="height: 14px; vertical-align: middle; margin-right: 1px;">
+            Received Chinese National Scholarship.Only 0.2% of Chinese undergraduates can receive this award.
+          </li>
+          <li>
+            [10/2024]
+            <img src="./images/yanhua.png" style="height: 14px; vertical-align: middle; margin-right: 1px;">
+            Received Chinese National Scholarship.Only 0.2% of Chinese undergraduates can receive this award.
+          </li>
+          <li>
+            [06/2024]
+            <img src="./images/yanhua.png" style="height: 14px; vertical-align: middle; margin-right: 1px;">
+            Received Chinese National Scholarship.Only 0.2% of Chinese undergraduates can receive this award.
+          </li>
+          <li>
+            [06/2024]
+            <img src="./images/biye.png" style="height: 14px; vertical-align: middle; margin-right: 1px;">
+            Received Chinese National Scholarship.Only 0.2% of Chinese undergraduates can receive this award.
+          </li>
+          <li>
+            [09/2023]
+            <img src="./images/yanhua.png" style="height: 14px; vertical-align: middle; margin-right: 1px;">
+            Received Chinese National Scholarship.Only 0.2% of Chinese undergraduates can receive this award.
+          </li>
+          <li>
+            [08/2023]
+            <img src="./images/news.png" style="height: 14px; vertical-align: middle; margin-right: 1px;">
+            Received Chinese National Scholarship.Only 0.2% of Chinese undergraduates can receive this award.
+          </li>
+        </ul>
+      </div> -->
+
+
+
+
+
+      <!-- # mark 教育经历 -->
+      <h2 class="h2_background" id="edu">
+        <img src="./images/school.png" style="height: 25px; vertical-align: middle; margin-right: 1px;">
+        Education & Visiting
+      </h2>
+      <table id="tbPublications" width="100%" align="center" class="table_background">
+        <tbody>
+          <tr>
+            <td class="education_logo_cell">
+              <img src="./images/central-south-university-logo.png" class="education_logo"
+                alt="Central South University logo">
+            </td>
+            <td>
+              <p class="italic_school">Central South University, Changsha, China</p>
+              <p>M.S. in Remote Sensing Science and Technology</p>
+              <p><strong>Advisors:</strong> <a class="introduction_link"
+                  href="https://faculty.csu.edu.cn/taochao/zh_CN/zdylm/90564/list/index.htm" target="_blank"
+                  rel="noopener noreferrer">Prof. Chao Tao</a> and <a class="introduction_link"
+                  href="https://faculty.csu.edu.cn/lihaifeng/zh_CN/zdylm/100053/list/index.htm" target="_blank"
+                  rel="noopener noreferrer">Prof. Haifeng Li</a></p>
+              <p>Sep. 2025 - Jun. 2028</p>
+            </td>
+          </tr>
+          <tr>
+            <td class="education_logo_cell">
+              <img src="./images/northeastern-university-logo.png" class="education_logo"
+                alt="Northeastern University logo">
+            </td>
+            <td>
+              <p class="italic_school">Northeastern University, Shenyang, China</p>
+              <p>B.Eng. in Surveying and Mapping Engineering</p>
+              <p><strong>Advisor:</strong> <a class="introduction_link"
+                  href="http://www.zitu.neu.edu.cn/2019/0429/c1099a122695/page.htm" target="_blank"
+                  rel="noopener noreferrer">Prof. Defu Che</a></p>
+              <p>Sep. 2021 - Jun. 2025</p>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+
+
+
+      <h2 class="h2_background" id="pub">
+        <img src="./images/paper.png" style="height: 25px; vertical-align: middle; margin-right: 1px;">
+        Selected Publications
+      </h2>
+      <div style="font-size: 80%">
+        <a> <strong>Notes:</strong> Joint first authors are indicated using * and corresponding authors are indicated
+          using <sup>&#8224</sup>. </a>
+      </div>
+      <table id="tbPublications" width="100%" align="center" class="table_background">
+        <tbody>
+          <tr>
+            <td width="300">
+              <div class="pub_container">
+                <img src="./images/learning-target-priors-framework.png" class="pub_image"
+                  alt="Framework of the decoupled training paradigm for cross-modal image translation">
+                <div class="pub_text-overlay">Preprint</div>
+              </div>
+            </td>
+            <td>
+              <p class="italic">
+                <a href="https://openreview.net/forum?id=6ICgicWzIo" target="_blank" rel="noopener noreferrer"
+                  style="color: #224B8D;">Learning the Target Priors Before Image Translation: A Decoupled Training
+                  Paradigm for Cross-Modal Image Translation in Remote Sensing</a>
+              </p>
+              <p>
+                <strong><a href="https://openreview.net/profile?id=~Keyan_Hu1" target="_blank"
+                    rel="noopener noreferrer">Keyan Hu</a><sup>*</sup></strong>,
+                <strong><a href="https://openreview.net/profile?id=~Mingtao_Wang1" target="_blank"
+                    rel="noopener noreferrer">Mingtao Wang</a><sup>*</sup></strong>,
+                <a href="https://openreview.net/profile?id=~Ji_Qi4" target="_blank" rel="noopener noreferrer">Ji
+                  Qi</a>,
+                <a href="https://openreview.net/profile?id=~Ziyu_Zhou18" target="_blank"
+                  rel="noopener noreferrer">Ziyu Zhou</a>,
+                <a href="https://openreview.net/profile?id=~tiandong_shi1" target="_blank"
+                  rel="noopener noreferrer">Tiandong Shi</a>,
+                <a href="https://openreview.net/profile?id=~Haifeng_Li1" target="_blank"
+                  rel="noopener noreferrer">Haifeng Li</a>, and
+                <a href="https://openreview.net/profile?id=~Chao_Tao3" target="_blank" rel="noopener noreferrer">Chao
+                  Tao</a>
+              </p>
+              <p><strong>Released:</strong> Aug. 1, 2026 (Preprint)</p>
+              <p>
+                <a href="./papers/learning-the-target-priors.pdf" class="styled-link" target="_blank">[PDF]</a>
+                <a href="https://openreview.net/forum?id=6ICgicWzIo" class="styled-link" target="_blank"
+                  rel="noopener noreferrer">[OpenReview]</a>
+              </p>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+
+      <!-- # mark 项目经历 -->
+      <h2 class="h2_background" id="exp">
+        <img src="./images/company.png" style="height: 25px; vertical-align: middle; margin-right: 1px;">
+        Project Experience
+      </h2>
+      <div class="table_background">
+        <section class="project_entry">
+          <div class="project_header">
+            <h3 class="project_title">Physical UAV Vision-Language Navigation System with Cloud-based VLA and
+              Onboard Trajectory Optimization</h3>
+            <span class="project_meta">Independent Project | Aug. 2026 - Oct. 2026</span>
+          </div>
+          <p><a href="https://github.com/Bestboy125/dji_embodied_agent_uav" class="styled-link" target="_blank"
+              rel="noopener noreferrer">[Project Repository]</a></p>
+          <ul>
+            <li>Built a ROS-based communication protocol and addressed remote-inference latency through a hybrid
+              architecture in which a cloud-based vision-language-action model performs semantic reasoning and an
+              onboard obstacle-avoidance and motion-control module optimizes trajectories. Deployed the system on a
+              physical UAV to complete embodied interaction tasks in indoor environments, including approaching,
+              flying past, and orbiting target objects.</li>
+          </ul>
+        </section>
+
+        <section class="project_entry">
+          <div class="project_header">
+            <h3 class="project_title">Design of a Physical UAV Agent System for Embodied Tasks</h3>
+            <span class="project_meta">Independent Project | Oct. 2024 - Jun. 2025</span>
+          </div>
+          <p><a href="https://github.com/Bestboy125/dji_embodied_agent_uav" class="styled-link" target="_blank"
+              rel="noopener noreferrer">[Project Repository]</a></p>
+          <div class="project_entry_layout">
+            <img src="./images/physical-uav-agent-system.png" class="project_visual"
+              alt="Architecture of the physical UAV agent system for embodied tasks">
+            <div>
+              <ul>
+                <li>Developed a model toolkit for semantic object detection, segmentation, and tracking. Applied
+                  chain-of-thought reasoning and perception-enhanced prompt engineering to improve the action reasoning
+                  and tool-use capabilities of vision-language models, increasing the completion rate of target
+                  information gathering and target tracking-and-approach tasks from <strong>10% to 25%</strong>.</li>
+                <li>Designed flight-control interfaces using the DJI Phantom SDK and developed an interactive Android
+                  app, establishing an end-to-end workflow spanning data collection, algorithm design, environment
+                  simulation, and real-world validation. The platform supported dynamic, real-world embodied-task data
+                  collection for the ISPRS 2026 (SCI Q1) journal paper <em>BEDI: A Comprehensive Benchmark for
+                    Evaluating Embodied Agents on UAVs</em>.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="project_entry">
+          <div class="project_header">
+            <h3 class="project_title">Automated Material Sorting System Using Machine Vision and a Soft Robotic
+              Gripper</h3>
+            <span class="project_meta">Vision Team Lead | Mar. 2023 - Sep. 2023</span>
+          </div>
+          <p><a href="https://neuaslab.com/#platform4" class="styled-link" target="_blank"
+              rel="noopener noreferrer">[Project Page]</a></p>
+          <ul>
+            <li>Developed a YOLOv8-based visual object detection module, integrated the algorithm with a camera, and
+              adapted the software to the hardware platform to output target localization information. Led the vision
+              team and demonstrated the completed system during Northeastern University's centennial alumni
+              homecoming event.</li>
+          </ul>
+        </section>
+      </div>
+
+      <!-- # mark 个人获奖 -->
+      <h2 class="h2_background" id="Awards">
+        <img src="./images/honor.png" style="height: 25px; vertical-align: middle; margin-right: 1px;">
+        Individual Awards
+      </h2>
+
+      <div class="table_background_x">
+        <p><strong>2025</strong> - First-Class Graduate Scholarship, Central South University
+          <strong>(RMB 10,000)</strong>.</p>
+        <p><strong>2025</strong> - Third Prize, “Huawei Cup” China Graduate Mathematical Contest in Modeling
+          <strong>(Top 20%, RMB 1,200)</strong>.</p>
+        <p><strong>2025</strong> - Northeastern University Feiyue Education Scholarship
+            <strong>(RMB 5,000)</strong>.</p>
+        <p><strong>2024</strong> - Grand Prize in Surveying and Mapping Programming, National College Students
+          Surveying and Mapping Innovation and Entrepreneurship Intelligent Competition
+          <strong>(10th out of 744 teams, Top 5%)</strong>.</p>
+        <p><strong>2024</strong> - First Prize, Northeast Regional Competition, China Collegiate Computing Contest -
+          Network Technology Challenge.</p>
+        <p><strong>2024</strong> - National Third Prize, China Collegiate Computing Contest - Network Technology
+          Challenge.</p>
+        <p><strong>2024</strong> - Provincial Second Prize, National College Student Computer Design Competition.</p>
+        <p><strong>2023</strong> - Provincial First Prize, National College Student Computer Design Competition.</p>
+        <p><strong>2023</strong> - National Third Prize, National College Student Computer Design Competition.</p>
+        <p><strong>2024</strong> - Outstanding Individual for Academic Excellence, Northeastern University.</p>
+        <p><strong>2024</strong> - Jianlong Steel Named Scholarship <strong>(RMB 2,000)</strong>.</p>
+
+      </div>
+      <div class="body_awards">
+        <div class="carousel-container">
+          <div class="carousel" id="carousel">
+            <img src="./images/award-2025-huawei-cup.png"
+              alt="2025 Huawei Cup China Graduate Mathematical Contest in Modeling certificate">
+            <img src="./images/award-2024-surveying-programming.png"
+              alt="2024 Surveying and Mapping Programming Grand Prize certificate">
+            <img src="./images/award-2024-network-challenge-regional-first.jpg"
+              alt="2024 Network Technology Challenge Northeast Regional First Prize certificate">
+            <img src="./images/award-2024-computer-design-provincial-second.png"
+              alt="2024 Provincial Computer Design Competition Second Prize certificate">
+            <img src="./images/award-2023-computer-design-national-third.png"
+              alt="2023 National Computer Design Competition Third Prize certificate">
+            <img src="./images/award-2023-computer-design-provincial-first.png"
+              alt="2023 Provincial Computer Design Competition First Prize certificate">
+          </div>
+        </div>
+      </div>
+
+      <div class="gray-line">
+        <span class="star">★</span> <!-- 星星 -->
+      </div>
+      <br>
+      <div style="display:inline-block;width:350px;color:gray;">
+        Copyright @ <span id="current-year"></span> Mingtao Wang. All rights reserved.
+      </div>
+      <script>
+        // 获取当前年份并显示在页面上
+        const currentYear = new Date().getFullYear();
+        document.getElementById('current-year').textContent = currentYear;
+      </script>
+      <div class="container" style="text-align: center;">
+        <!-- <div style="display:inline-block;width:500px; background-color:#F1F5F6;">
+          <script type="text/javascript" id="clustrmaps"
+            src="link map"></script>
+        </div> -->
+        
+        <!-- <div style="display:inline-block;width:350px; background-color:#F1F5F6;">
+          <script type="text/javascript"
+            src="//rf.revolvermaps.com/0/0/1.js?i=55ov3aajk6c&amp;s=220&amp;m=0&amp;v=true&amp;r=false&amp;b=F1F5F6&amp;n=false&amp;c=ff0000"
+            async="async">
+            </script>
+        </div> -->
+        <!-- <div>
+          <script type="text/javascript"
+            src="//rf.revolvermaps.com/0/0/0.js?i=5twggxfwagg&amp;d=3&amp;p=0&amp;b=0&amp;w=293&amp;g=2&amp;f=times_new_roman&amp;fs=14&amp;r=0&amp;c0=362b05&amp;c1=375363&amp;c2=000000&amp;ic0=0&amp;ic1=0"
+            async="async">
+            </script>
+        </div> -->
+      </div>
+      <div class="gray-line">
+        <span class="star">💕</span> <!-- 星星 -->
+      </div>
+
+    </div>
+  </div>
+</body>
+
+</html>
