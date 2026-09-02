@@ -271,18 +271,24 @@
       <div class="table_background">
         <section class="project_entry">
           <div class="project_header">
-            <h3 class="project_title">Physical UAV Vision-Language Navigation System with Cloud-based VLA and
-              Onboard Trajectory Optimization</h3>
-            <span class="project_meta">Independent Project | Aug. 2026 - Oct. 2026</span>
+            <h3 class="project_title">VLA Model Training and Real-World Deployment for High- and Low-Altitude UAV
+              Target Interaction Tasks</h3>
+            <span class="project_meta">Independent Project | Feb. 2026 - Oct. 2026</span>
           </div>
-          <p><a href="https://github.com/Bestboy125/dji_embodied_agent_uav" class="styled-link" target="_blank"
+          <p><a href="https://github.com/Bestboy125/vla-diff-planner-stack" class="styled-link" target="_blank"
               rel="noopener noreferrer">[Project Repository]</a></p>
           <ul>
-            <li>Built a ROS-based communication protocol and addressed remote-inference latency through a hybrid
-              architecture in which a cloud-based vision-language-action model performs semantic reasoning and an
-              onboard obstacle-avoidance and motion-control module optimizes trajectories. Deployed the system on a
-              physical UAV to complete embodied interaction tasks in indoor environments, including approaching,
-              flying past, and orbiting target objects.</li>
+            <li>Reproduced research implementations, configured multi-GPU training, and deployed trained models on a
+              physical UAV. Built a distributed training environment with <strong>8 NVIDIA RTX PRO 6000 GPUs</strong>
+              and performed both full-parameter and LoRA fine-tuning of <strong>π0 and π0.5</strong> on
+              <strong>HUGE-Bench</strong>, reproducing related ECCV 2026 work and validating inference and action
+              execution in simulation.</li>
+            <li>Applied LoRA fine-tuning to <strong>OpenVLA, π0, and π0.5</strong> on the
+              <strong>UAV-Flow</strong> dataset to reproduce related NeurIPS 2025 work.</li>
+            <li>Designed a ROS-based cloud-edge communication protocol and addressed remote-inference latency through
+              a collaborative framework combining cloud-based VLA semantic decision-making with onboard obstacle
+              avoidance, trajectory planning, and control. Validated the framework in NVIDIA Isaac Sim, conducted
+              real-world deployment tests, and completed closed-loop data evaluation.</li>
           </ul>
         </section>
 
@@ -314,17 +320,17 @@
 
         <section class="project_entry">
           <div class="project_header">
-            <h3 class="project_title">Automated Material Sorting System Using Machine Vision and a Soft Robotic
-              Gripper</h3>
-            <span class="project_meta">Vision Team Lead | Mar. 2023 - Sep. 2023</span>
+            <h3 class="project_title">3D Reconstruction Using SLAM and Point Cloud Colorization</h3>
+            <span class="project_meta">Independent Project | May 2022 - Mar. 2024</span>
           </div>
-          <p><a href="https://neuaslab.com/#platform4" class="styled-link" target="_blank"
-              rel="noopener noreferrer">[Project Page]</a></p>
           <ul>
-            <li>Developed a YOLOv8-based visual object detection module, integrated the algorithm with a camera, and
-              adapted the software to the hardware platform to output target localization information. Led the vision
-              team and demonstrated the completed system during Northeastern University's centennial alumni
-              homecoming event.</li>
+            <li>Developed a SLAM system based on the FAST-LIO2 LiDAR-inertial odometry framework, addressing drift in
+              long, straight corridors where geometric features are sparse. Colorized SLAM-generated point clouds
+              through joint intrinsic-extrinsic calibration and temporal synchronization, enabling clearer, more
+              accurate, and interpretable colored 3D maps.</li>
+            <li>Designed a cart-based 3D reconstruction platform integrating sensors, onboard computing hardware, and
+              mapping algorithms. The system supports an end-to-end workflow for simultaneous data acquisition and
+              real-time mapping in long, corridor-like environments.</li>
           </ul>
         </section>
       </div>
