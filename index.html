@@ -269,27 +269,89 @@
         Project Experience
       </h2>
       <div class="table_background">
-        <section class="project_entry">
+        <section class="project_entry project_entry_compact">
           <div class="project_header">
-            <h3 class="project_title">VLA Model Training and Real-World Deployment for High- and Low-Altitude UAV
-              Target Interaction Tasks</h3>
-            <span class="project_meta">Independent Project | Feb. 2026 - Oct. 2026</span>
+            <h3 class="project_title">Robotics Foundation Model Engineer</h3>
+            <span class="project_meta">Internship | Sep. 2026 - Dec. 2026</span>
           </div>
-          <p><a href="https://github.com/Bestboy125/vla-diff-planner-stack" class="styled-link" target="_blank"
-              rel="noopener noreferrer">[Project Repository]</a></p>
-          <ul>
-            <li>Reproduced research implementations, configured multi-GPU training, and deployed trained models on a
-              physical UAV. Built a distributed training environment with <strong>8 NVIDIA RTX PRO 6000 GPUs</strong>
-              and performed both full-parameter and LoRA fine-tuning of <strong>π0 and π0.5</strong> on
-              <strong>HUGE-Bench</strong>, reproducing related ECCV 2026 work and validating inference and action
-              execution in simulation.</li>
-            <li>Applied LoRA fine-tuning to <strong>OpenVLA, π0, and π0.5</strong> on the
-              <strong>UAV-Flow</strong> dataset to reproduce related NeurIPS 2025 work.</li>
-            <li>Designed a ROS-based cloud-edge communication protocol and addressed remote-inference latency through
-              a collaborative framework combining cloud-based VLA semantic decision-making with onboard obstacle
-              avoidance, trajectory planning, and control. Validated the framework in NVIDIA Isaac Sim, conducted
-              real-world deployment tests, and completed closed-loop data evaluation.</li>
-          </ul>
+          <p><strong><span lang="zh-CN">微分智飞（杭州）科技有限公司</span></strong></p>
+          <p><em>Embodied VLN · VLA (SFT &amp; RL) · World Action Models (WAMs) · 3DGS Simulation ·
+              Diffusion Distillation</em></p>
+          <p>Built the synthetic data pipeline, closed-loop 3D Gaussian Splatting (3DGS)
+            simulator, and evaluation benchmark from scratch for the company's end-to-end System 1 navigation stack.
+            Evaluated vision-language-action (VLA) and world action models for short-horizon UAV navigation and
+            documented the results in a research manuscript.</p>
+          <p><strong>[PDF] [code] [project page]</strong> <em>(Coming soon)</em></p>
+          <div class="project_entry_layout">
+            <a class="project_figure_link" href="./images/short-horizon-uav-navigation.png"
+              target="_blank" rel="noopener noreferrer">
+              <img src="./images/short-horizon-uav-navigation.png" class="project_visual" width="2000" height="1126"
+                loading="lazy"
+                alt="Full-size short-horizon UAV navigation framework, from synthetic data and 3DGS simulation to policy training and flight">
+            </a>
+            <ul>
+              <li><strong>Multimodal data synthesis and relabeling.</strong> Built an automated pipeline using
+                multimodal and video generation models, with an LLM for quality filtering and relabeling. Produced
+                <strong>1 million training examples</strong> pairing short instructions and detailed reasoning traces
+                with first-person imagery and continuous trajectories, raising the usable-data rate to
+                <strong>80%</strong>.</li>
+              <li><strong>3DGS scene labeling and trajectory collection.</strong> Integrated open-source, Marble-generated,
+                and self-captured scenes. Combined SAM, object detection, and a VLM to automate 3D semantic labeling in
+                a gsplat-based simulator. Used start-pose sampling, path search, and VLM review to collect
+                <strong>over 7,000 high-fidelity closed-loop trajectories</strong> across indoor and outdoor scenes.</li>
+              <li><strong>VLA supervised fine-tuning and online reinforcement learning.</strong> Fine-tuned OpenVLA-OFT,
+                π0, and π0.5 on 20,000 synthetic navigation videos, open data, and 3DGS trajectories. Ran online rollouts
+                with GRPO and ReCAP in simulation, raising closed-loop success on object orbiting from
+                <strong>0% to 50%</strong>.</li>
+              <li><strong>33B video world model and two-step inference.</strong> Adapted MiniMax-H3 FL2VA with LoRA,
+                flow matching, and velocity-field distillation to generate first-person trajectories for 18 UAV task
+                types from short instructions while preserving the base model's general capabilities. Used residual
+                LoRA, two-step full-trajectory DMD2 distillation, and latent-space adversarial training to cut
+                inference to <strong>two steps and 7 s per run on one GPU</strong> (down from 14 s), while maintaining
+                <strong>90% on the open-loop metric and 50% closed-loop 3DGS navigation success</strong>.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="project_entry project_entry_compact">
+          <div class="project_header">
+            <h3 class="project_title">NavAstraAgent: Long-Horizon Vision-Language Navigation and Recursive Self-Improvement</h3>
+            <span class="project_meta">Research Project | Jul. 2026 - Nov. 2026</span>
+          </div>
+          <p><em>Embodied VLN · Agent Harness · MCP &amp; Tool Use · Recursive Self-Improvement ·
+              3D Spatial Memory</em></p>
+          <p>Designed a VLM-driven, closed-loop navigation harness to address ambiguous targets,
+            redundant exploration, and premature stops. With model weights frozen, recursive self-improvement (RSI)
+            from failed runs raised success on <strong>150 Habitat-GS ObjectNav tasks from 17.33% to 38.67%</strong>
+            and path efficiency (SPL) from <strong>0.0988 to 0.1953</strong>, outperforming geometric navigation
+            baselines SuperNav and NavHarness.</p>
+          <p><strong>[PDF] [code] [project page]</strong> <em>(Coming soon)</em></p>
+          <div class="project_entry_layout">
+            <a class="project_figure_link" href="./images/navastra-agent.png" target="_blank" rel="noopener noreferrer">
+              <img src="./images/navastra-agent.png" class="project_visual" width="2000" height="1161" loading="lazy"
+                alt="Full-size NavAstraAgent architecture with online navigation and offline harness improvement">
+            </a>
+            <ul>
+              <li><strong>MCP tool library and navigation skills.</strong> Built <strong>18 standardized MCP tools</strong>
+                (12 foundational and 6 enhanced) for observation, mapping, execution, and recovery. Combined Grounding
+                DINO, SAM, MoGe-2 depth estimation, and the EGO local planner for 3D target localization, cross-step
+                tracking checks, and landmark-based backtracking. Added motion-state feedback and image capture on
+                interruptions, and configured <strong>seven navigation skill categories</strong> that load on demand
+                for exploration, approach, recovery, and arrival verification.</li>
+              <li><strong>Designer–Navigator improvement loop.</strong> Used a frozen Qwen3.8-27B model for navigation
+                and an offline Designer (Codex with GPT-6.2-Astra) to review failure keyframes, tool calls, and scores.
+                The Designer revised tool interfaces, skill policies, and context structure, and candidates were
+                evaluated from matched starting poses under the same action budget. The resulting harness integrated
+                multiview depth, planned paths with clearance for the vehicle's footprint, and checked multiple
+                conditions before stopping near the goal.</li>
+              <li><strong>Paired ablations and cross-scene evaluation.</strong> With the Navigator and decision budget
+                fixed, enhanced tools, navigation skills, and structured context improved success from
+                <strong>17.33% (26/150) to 28.00% (42/150)</strong>. Five rounds of RSI added <strong>10.67 percentage
+                points</strong>, reaching <strong>38.67% (58/150)</strong>. On the instance-level Outdoor-50 benchmark,
+                success increased from <strong>2% to 18% (9×)</strong>. The harness also exceeded the native geometric
+                Navigator baseline in path efficiency (<strong>0.1953 vs. 0.0542 SPL</strong>).</li>
+            </ul>
+          </div>
         </section>
 
         <section class="project_entry">

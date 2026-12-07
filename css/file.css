@@ -81,6 +81,27 @@
   margin-top: 12px;
 }
 
+.project_entry_compact .project_entry_layout {
+  align-items: start;
+}
+
+.project_figure_link {
+  display: block;
+}
+
+.project_figure_link .project_visual {
+  height: auto;
+}
+
+.project_entry_compact > p {
+  font-size: 0.95em;
+  line-height: 1.6;
+}
+
+.project_entry_compact > p:first-of-type {
+  margin-top: 6px;
+}
+
 .project_visual {
   display: block;
   width: 100%;
@@ -114,8 +135,25 @@
   padding-left: 10px;
 }
 
+.project_entry_compact .project_entry_layout > ul {
+  margin: 0;
+  padding-left: 1.25em;
+  font-size: 0.9em;
+}
+
 .project_entry li {
   line-height: 1.6;
+}
+
+.project_entry_compact li {
+  margin-bottom: 6px;
+  line-height: 1.5;
+  list-style-position: outside;
+  text-indent: 0;
+}
+
+.project_entry_compact li:last-child {
+  margin-bottom: 0;
 }
 
 .project_entry li::before {
